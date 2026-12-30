@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "UCI y Cardiología Intensiva",
+  "short_name": "UCI Cardio",
+  "description": "Calculadoras, escalas, dosis y guías de bolsillo de UCI y cardiología intensiva.",
+  "lang": "es",
+  "start_url": "./?lang=es",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4a145a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
