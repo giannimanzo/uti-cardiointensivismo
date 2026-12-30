@@ -1,0 +1,18 @@
+name: Publicar nova versao
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Trocar index
+        run: |
+          git config user.name "giannimanzo"
+          git config user.email "giannimanzo@users.noreply.github.com"
+          git mv -f uti-e-cardiointensivismo-github.html index.html
+          ls -l index.html google4419113598269d0f.html sitemap.xml robots.txt
+          git commit -m "Publicar nova versao do site (index.html)"
+          git push
