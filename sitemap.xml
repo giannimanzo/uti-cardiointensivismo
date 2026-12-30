@@ -5,6 +5,9 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giannimanzo.github.io/uti-cardiointensivismo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://giannimanzo.github.io/uti-cardiointensivismo/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://giannimanzo.github.io/uti-cardiointensivismo/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://giannimanzo.github.io/uti-cardiointensivismo/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://giannimanzo.github.io/uti-cardiointensivismo/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://giannimanzo.github.io/uti-cardiointensivismo/"/>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
