@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://giannimanzo.github.io/uti-cardiointensivismo/sitemap.xml
