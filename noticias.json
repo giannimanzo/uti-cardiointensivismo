@@ -1,1 +1,71 @@
-{"items":[{"date":"23/12/2026","source":"Nature Communications","title":"Real-time measurement of mean systemic filling pressure and cardiac efficiency in the intensive care unit","url":"https://www.nature.com/articles/s41467-026-80717-z"},{"date":"22/12/2026","source":"Intensive Care Medicine","title":"U-PHOENYCS—a universal classification tool for hospital-acquired pneumonia patients","url":"https://link.springer.com/article/10.1007/s00134-026-08703-z"},{"date":"22/12/2026","source":"Intensive Care Medicine","title":"Cellular therapies for ARDS: promising strategies to address translational challenges","url":"https://link.springer.com/article/10.1007/s00134-026-08657-2"},{"date":"22/12/2026","source":"European Journal of Heart Failure","title":"Acute myocardial infarction vs acute decompensated heart failure in cardiogenic shock: a systematic review and meta-analysis of clinical phenotypes and mortality","url":"https://academic.oup.com/eurjhf/article/28/8/1864/8704387"},{"date":"22/12/2026","source":"CHEST","title":"Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline","url":"https://pubmed.ncbi.nlm.nih.gov/43228259/"},{"date":"21/12/2026","source":"Critical Care","title":"Association between ApoA-I and HDL subspecies, immune activation, and disease severity in sepsis","url":"https://link.springer.com/article/10.1186/s13054-026-06523-7"},{"date":"21/12/2026","source":"Scientific Reports","title":"Propensity score overlap-weighted landmark cohort study of early dexmedetomidine exposure and 28-day mortality in invasively ventilated patients with cardiogenic shock","url":"https://doi.org/10.1038/s41598-026-85231-2"},{"date":"18/12/2026","source":"American Journal of Respiratory and Critical Care Medicine","title":"Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report","url":"https://pubmed.ncbi.nlm.nih.gov/43209816/"},{"date":"17/12/2026","source":"AHA/ASA (Stroke)","title":"New stroke guideline calls for faster diagnosis, coordinated treatment of bleeding strokes","url":"https://newsroom.heart.org/news/new-stroke-guideline-calls-for-faster-diagnosis-coordinated-treatment-of-bleeding-strokes"},{"date":"16/12/2026","source":"The Lancet","title":"Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial","url":"https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)02249-X.pdf"},{"date":"nov/2026","source":"AMIB / Critical Care Science","title":"AMIB Guidelines on circulatory shock: evaluation, monitoring, and hemodynamic assessment","url":"https://criticalcarescience.org/article/amib-guidelines-on-circulatory-shock-evaluation-monitoring-and-hemodynamic-assessment/"}],"updated":"2027-01-01"}
+{
+  "updated": "2027-01-02",
+  "items": [
+    {
+      "source": "American Journal of Critical Care",
+      "date": "01/01/2027",
+      "title": "How Goals-of-Care Conversations Are Documented for Patients Receiving Extracorporeal Membrane Oxygenation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263650/"
+    },
+    {
+      "source": "Journal of Intensive Care Medicine",
+      "date": "26/12/2026",
+      "title": "Effect of Adjunctive Acetylcholinesterase Inhibitor Therapy on Mortality in Sepsis and Septic Shock: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242537/"
+    },
+    {
+      "source": "CHEST",
+      "date": "22/12/2026",
+      "title": "Catheter-Directed Thrombolysis for Acute Intermediate-Risk Pulmonary Embolism: An Evidence-Stratified Meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228260/"
+    },
+    {
+      "source": "Journal of Cardiac Failure",
+      "date": "22/12/2026",
+      "title": "Cardiogenic Shock Classification and Critical Care Therapies Pre-Implant Predict Mortality in Intermacs Profile 1 Patients Undergoing LVAD Implantation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228247/"
+    },
+    {
+      "source": "European Heart Journal",
+      "date": "21/12/2026",
+      "title": "Correction to: 2026 ESC Guidelines for the management of heart failure",
+      "url": "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag1025/9264060"
+    },
+    {
+      "source": "Journal of the American Heart Association",
+      "date": "18/12/2026",
+      "title": "Early Impella-Based Left Ventricular Unloading During Venoarterial-Extracorporeal Membrane Oxygenation for Cardiogenic Shock: A Propensity-Matched Analysis of Clinical Outcomes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218225/"
+    },
+    {
+      "source": "Journal of Emergencies, Trauma, and Shock",
+      "date": "15/12/2026",
+      "title": "To Determine the Role of Methylene Blue in Septic Shock as a Vasopressor Sparing Agent: A Prospective Randomized Controlled Study",
+      "url": "https://doi.org/10.4103/jets.jets_129_25"
+    },
+    {
+      "source": "American Journal of Respiratory and Critical Care Medicine",
+      "date": "11/12/2026",
+      "title": "Positive end-expiratory pressure titration with electrical impedance tomography versus low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167983/"
+    },
+    {
+      "source": "ACC/AHA",
+      "date": "10/12/2026",
+      "title": "Updated ACC/AHA Guideline Emphasizes Primary Prevention of Heart Disease, Stroke Across the Life Course",
+      "url": "https://www.acc.org/about-acc/press-releases/2026/12/10/21/18/updated-acc-aha-guideline-emphasizes-primary-prevention"
+    },
+    {
+      "source": "Anaesthesia Critical Care & Pain Medicine",
+      "date": "10/12/2026",
+      "title": "Low versus high blood pressure targets in critically ill and surgical patients: a systematic review and meta-analysis of randomized controlled trials",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166676/"
+    },
+    {
+      "source": "AMIB / Critical Care Science",
+      "date": "nov/2026",
+      "title": "AMIB Guidelines on circulatory shock: evaluation, monitoring, and hemodynamic assessment",
+      "url": "https://criticalcarescience.org/article/amib-guidelines-on-circulatory-shock-evaluation-monitoring-and-hemodynamic-assessment/"
+    }
+  ]
+}
